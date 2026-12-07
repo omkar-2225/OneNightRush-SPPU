@@ -1396,12 +1396,28 @@ h3 {
   font: 14px var(--sans);
   letter-spacing: 0;
   text-transform: none;
+  border-radius: 6px;
 }
 
 .filter-field select:disabled {
   background: var(--paper-deep);
   color: var(--muted);
   opacity: 1;
+}
+
+.filter-field select:focus{
+  outline: 1px solid var(--orange);
+  outline-offset: 2px;
+}
+
+.fileter-field select option{
+  background: var(--paper);
+  color: var(--ink)
+}
+
+:root[data-theme="dark"] .filter-field select option {
+  background: #151819;
+  color: var(--ink);
 }
 
 .browse-submit {
