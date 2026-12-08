@@ -41,6 +41,8 @@ export default function BrowseFilters({ branch: initialBranch, year: initialYear
         <select name="branch" value={branch} onChange={changeBranch}>
           <option value="First Year">First Year · common to all branches</option>
           <option value="Computer Engineering">Computer Engineering</option>
+          <option value="Information Technology Engineering">Information Technology Engineering</option>
+          <option value="Electronics & Telecommunication Engineering">Electronics & Telecommunication Engineering</option>
         </select>
       </label>
 
@@ -53,7 +55,11 @@ export default function BrowseFilters({ branch: initialBranch, year: initialYear
           disabled={isFirstYear}
         >
           {yearOptions.map((option) => (
-            <option key={option.value} value={option.value}>
+            <option
+              key={option.value}
+              value={option.value}
+              disabled={!isFirstYear && option.value === 1}
+            >
               {option.label}
             </option>
           ))}

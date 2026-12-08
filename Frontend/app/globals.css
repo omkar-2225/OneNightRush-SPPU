@@ -1420,6 +1420,11 @@ h3 {
   color: var(--ink);
 }
 
+.filter-field select option:checked {
+  background-color: var(--green);
+  color: var(--on-accent);
+}
+
 .browse-submit {
   justify-content: center;
   min-height: 45px;
