@@ -51,9 +51,25 @@ export default function Home() {
             <span className="shelf-index">02</span>
             <span>
               <strong>Computer Engineering</strong>
-              <small>Second Year · Semester 3</small>
+              <small>SE/TE/BE · Semester 3/4/5/6/8</small>
             </span>
             <span className="shelf-status">CE</span>
+          </div>
+          <div className="shelf-line">
+            <span className="shelf-index">02</span>
+            <span>
+              <strong>Information Technology Engineering</strong>
+              <small>SE/TE/BE · Semester 3/4/5/6/8</small>
+            </span>
+            <span className="shelf-status">IT</span>
+          </div>
+          <div className="shelf-line">
+            <span className="shelf-index">03</span>
+            <span>
+              <strong>Electronics & Telecommunication Engineering</strong>
+              <small>SE/TE/BE · Semester 3/4/5/6/8</small>
+            </span>
+            <span className="shelf-status">E&TC</span>
           </div>
           <div className="illustration-foot">
             Pick a subject. Find the material. Take it from there.
