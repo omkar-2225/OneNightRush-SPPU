@@ -54,13 +54,41 @@ export default function RootLayout({ children }) {
           </header>
           <main className="page">{children}</main>
           <footer className="foot">
-            <p>Unofficial. All content is for educational purposes only. Not affiliated with Savitribai Phule Pune University.</p>
-            <p>
-              <a href="https://forms.gle/xeuP8LWLWy1KVddF9" target="_blank" rel="noopener noreferrer">
+            <div className="foot-copy">
+              <p>
+                &copy; {new Date().getFullYear()} OneNightRush-SPPU. Free study
+                resources for SPPU engineering students.
+              </p>
+              <p>For educational purposes only.</p>
+            </div>
+            <p className="foot-disclaimer">
+              Independent student resource. Not affiliated with Savitribai
+              Phule Pune University.
+            </p>
+            <nav className="foot-links" aria-label="Footer links">
+              <a
+                href="https://forms.gle/xeuP8LWLWy1KVddF9"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Feedback &amp; corrections
               </a>
-              {" · "}Take a breath. Then take the next page.
-            </p>
+              <a href="mailto:onenightrush@gmail.com">Contact</a>
+              <a
+                href="https://www.instagram.com/onenightrush.sppu?gwpx=aGtpZGY4MnM2eWQ2"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
+              </a>
+              <a
+                href="https://whatsapp.com/channel/0029VbEXKvu2UPBKuwNVSP0F"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp updates
+              </a>
+            </nav>
           </footer>
         </div>
       </body>

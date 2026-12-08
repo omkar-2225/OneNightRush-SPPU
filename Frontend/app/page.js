@@ -135,6 +135,22 @@ export default function Home() {
         <div>
           <span>OneNightRush-SPPU</span>
           <p>Free question papers, Free question papers, solutions, unit notes and syllabus for SPPU engineering students, FE to BE</p>
+          <div className="footer-socials">
+            <a
+              className="footer-social-link"
+              href="https://www.instagram.com/onenightrush.sppu?gwpx=aGtpZGY4MnM2eWQ2"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit OneNightRush on Instagram"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle className="instagram-dot" cx="18" cy="6" r="1" />
+              </svg>
+              <span>Instagram</span>
+            </a>
+          </div>
         </div>
         <div>
           <h3>Papers & Notes</h3>
@@ -159,10 +175,34 @@ export default function Home() {
 
         <div>
           <h3>OneNightRush-SPPU</h3>
-          <span>Browse</span>
-          <span>About</span>
-          <span>Contact</span>
+          <Link className="footer-link" href="/browse">
+            Browse subjects
+          </Link>
+          <a className="footer-link" href="/">
+            About
+          </a>
+          <a className="footer-link" href="mailto:onenightrush@gmail.com">
+            Contact
+          </a>
         </div>
+        <a
+          className="footer-whatsapp"
+          href="https://whatsapp.com/channel/0029VbEXKvu2UPBKuwNVSP0F"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span className="footer-whatsapp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z" />
+              <path d="M9 8.5c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .6.4.7 1.1 1.4 1.9 1.8.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.2-.7 1.6-.5.5-1.2.7-2 .5-1.1-.3-2.4-.9-3.7-2.2-1.1-1.1-1.9-2.5-2.1-3.5-.2-.8.1-1.5.6-2Z" />
+            </svg>
+          </span>
+          <span className="footer-whatsapp-copy">
+            <strong>Join our WhatsApp Channel</strong>
+            <span>Get the latest study material and updates.</span>
+          </span>
+          <span className="footer-whatsapp-arrow" aria-hidden="true">↗</span>
+        </a>
       </section>
     </div>
   );
