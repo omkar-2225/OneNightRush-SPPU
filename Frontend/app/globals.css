@@ -1093,7 +1093,7 @@ h3 {
   grid-template-columns: minmax(0, 1.15fr) minmax(310px, 0.85fr);
   align-items: center;
   gap: clamp(42px, 8vw, 106px);
-  padding: 46px 0 84px;
+  padding: 0px 0 84px;
 }
 
 .pattern-label {
