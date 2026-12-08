@@ -1528,12 +1528,56 @@ h3 {
   text-underline-offset: 3px;
 }
 
-/* footer */
-.footer{
-  grid-template-rows: minmax();
+.footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 48px);
+  margin: 52px 0 24px;
+  padding: clamp(28px, 4vw, 44px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--soft-green);
+}
+
+.footer > div:first-child > span {
+  color: var(--green);
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.footer > div:first-child p {
+  max-width: 290px;
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer h3 {
+  margin: 3px 0 16px;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.footer > div:not(:first-child) > span {
+  display: block;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
 }
 
 @media (max-width: 900px) {
+  .footer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .landing-hero {
     grid-template-columns: minmax(0, 1fr) minmax(270px, 0.85fr);
     gap: 32px;
@@ -1585,6 +1629,13 @@ h3 {
 }
 
 @media (max-width: 520px) {
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 27px;
+    margin-top: 38px;
+    padding: 25px 22px;
+  }
+
   .pattern-label {
     gap: 7px;
     font-size: 9px;
