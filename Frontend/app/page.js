@@ -128,6 +128,42 @@ export default function Home() {
           Share feedback <span aria-hidden="true">↗</span>
         </a>
       </section>
+
+
+      {/* FOOTER */}
+      <section className="footer">
+        <div>
+          <span>OneNightRush-SPPU</span>
+          <p>Free question papers, Free question papers, solutions, unit notes and syllabus for SPPU engineering students, FE to BE</p>
+        </div>
+        <div>
+          <h3>Papers & Notes</h3>
+          <span>Question Papers</span>
+          <span>Unitwise Notes</span>
+          <span>Syllabus - 2024 Pattern</span>
+          <span>Reference Book</span>
+          <span>Question Bank & IMP question</span>
+        </div>
+
+        <div>
+          <h3>Branches</h3>
+          <span>First Year (FE)</span>
+          <span>Compurter Engineering</span>
+          <span>AI & Data Science</span>
+          <span>Information Technology</span>
+          <span>E & TC</span>
+          <span>Mechanical Engineering</span>
+          <span>Civil Engineering</span>
+          <span>Mechatronics Engineering</span>
+        </div>
+
+        <div>
+          <h3>OneNightRush-SPPU</h3>
+          <span>Browse</span>
+          <span>About</span>
+          <span>Contact</span>
+        </div>
+      </section>
     </div>
   );
 }

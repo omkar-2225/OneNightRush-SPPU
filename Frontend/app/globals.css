@@ -49,25 +49,36 @@ a {
   max-width: 1180px;
   min-height: 100vh;
   margin: 0 auto;
-  padding: 0 42px;
+  padding: 96px 42px 0;
 }
 
 .top {
-  position: relative;
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  min-height: 86px;
-  border-bottom: 1px solid var(--line);
+  justify-content: center;
+  width: calc(100% - 200px);
+  max-width: 1800px;
+  min-height: 70px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0 35px;
+  background: rgba(247, 245, 239, 0.82);
+  -webkit-backdrop-filter: blur(10px) saturate(150%);
+  backdrop-filter: blur(5px) saturate(150%);
 }
 
 .main-nav {
-  position: absolute;
-  left: 50%;
+  position: static;
   display: flex;
   align-items: center;
   gap: 20px;
-  transform: translateX(-50%);
+  margin-left: auto;
+  transform: none;
 }
 
 .theme-toggle {
@@ -175,7 +186,7 @@ a {
 }
 
 .top-note {
-  display: flex;
+  display: none;
   align-items: center;
   gap: 9px;
   letter-spacing: 0.08em;
@@ -190,11 +201,15 @@ a {
 }
 
 @media (min-width: 761px) and (max-width: 1000px) {
+  .sheet {
+    padding-top: 138px;
+  }
+
   .top {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 12px 20px;
-    padding: 14px 0;
+    padding: 14px 28px;
   }
 
   .brand {
@@ -211,6 +226,7 @@ a {
     position: static;
     grid-column: 1 / -1;
     grid-row: 2;
+    margin-left: 0;
     justify-content: space-between;
     transform: none;
   }
@@ -809,13 +825,13 @@ h3 {
 
 @media (max-width: 760px) {
   .sheet {
-    padding: 0 24px;
+    padding: 78px 24px 0;
   }
 
   .top {
     flex-wrap: wrap;
     gap: 14px;
-    padding: 13px 0;
+    padding: 13px 24px;
   }
 
   .main-nav {
@@ -948,11 +964,14 @@ h3 {
 
 @media (max-width: 520px) {
   .sheet {
-    padding: 0 18px;
+    padding: 80px 18px 0;
   }
 
   .top {
     min-height: 70px;
+    width: calc(100% - 36px);
+    padding-right: 18px;
+    padding-left: 18px;
   }
 
   .brand {
@@ -1509,6 +1528,11 @@ h3 {
   text-underline-offset: 3px;
 }
 
+/* footer */
+.footer{
+  grid-template-rows: minmax();
+}
+
 @media (max-width: 900px) {
   .landing-hero {
     grid-template-columns: minmax(0, 1fr) minmax(270px, 0.85fr);
@@ -1631,6 +1655,10 @@ h3 {
   --orange: #efa07a;
   --soft-green: #171f1b;
   --on-accent: #101411;
+}
+
+:root[data-theme="dark"] .top {
+  background: rgba(12, 14, 15, 0.82);
 }
 
 :root[data-theme="dark"] body {
