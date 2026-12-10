@@ -3,6 +3,7 @@ import Link from "next/link";
 import MobileNav from "../components/MobileNav";
 import ThemeToggle from "../components/ThemeToggle";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next"
 
 const heading = Bricolage_Grotesque({
   subsets: ["latin"],
