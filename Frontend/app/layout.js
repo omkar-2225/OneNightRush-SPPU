@@ -3,7 +3,8 @@ import Link from "next/link";
 import MobileNav from "../components/MobileNav";
 import ThemeToggle from "../components/ThemeToggle";
 import "./globals.css";
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 const heading = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -93,6 +94,7 @@ export default function RootLayout({ children }) {
           </footer>
         </div>
         <Analytics/>
+        <SpeedInsights/>
       </body>
     </html>
   );
