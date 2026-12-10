@@ -92,6 +92,7 @@ export default function RootLayout({ children }) {
             </nav>
           </footer>
         </div>
+        <Analytics/>
       </body>
     </html>
   );
