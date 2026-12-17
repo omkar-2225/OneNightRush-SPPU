@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ReviewsSection from "../components/ReviewsSection";
 
 const feedbackUrl = "https://forms.gle/xeuP8LWLWy1KVddF9";
 
@@ -110,6 +111,76 @@ export default function Home() {
         </div>
       </section>
 
+      <ReviewsSection />
+
+      <section className="faq-section" aria-labelledby="faq-title">
+        <div className="faq-intro">
+          <span className="section-kicker">Need a hand?</span>
+          <h2 id="faq-title">Questions students ask</h2>
+          <p>
+            Still need help?{" "}
+            <a href={feedbackUrl} target="_blank" rel="noopener noreferrer">
+              Send us a message.
+            </a>
+          </p>
+        </div>
+
+        <div className="faq-list">
+          <details className="faq-item" open>
+            <summary>
+              <span>Is OneNightRush free to use?</span>
+              <span className="faq-toggle" aria-hidden="true" />
+            </summary>
+            <p>
+              Yes. You can browse the study materials currently available on
+              the site without creating an account.
+            </p>
+          </details>
+          <details className="faq-item">
+            <summary>
+              <span>Which branches and years are covered?</span>
+              <span className="faq-toggle" aria-hidden="true" />
+            </summary>
+            <p>
+              First Year material is shared across engineering branches.
+              Computer Engineering materials are also available for selected
+              years and semesters. We are adding more coverage over time.
+            </p>
+          </details>
+          <details className="faq-item">
+            <summary>
+              <span>How do I find papers or notes for my subject?</span>
+              <span className="faq-toggle" aria-hidden="true" />
+            </summary>
+            <p>
+              Open Browse subjects, choose your branch, year and semester, then
+              select a subject and the material type you need.
+            </p>
+          </details>
+          <details className="faq-item">
+            <summary>
+              <span>Where do the papers and notes come from?</span>
+              <span className="faq-toggle" aria-hidden="true" />
+            </summary>
+            <p>
+              Resources are collected and organized for students by subject.
+              Check the resource details before relying on any material for
+              exam preparation.
+            </p>
+          </details>
+          <details className="faq-item">
+            <summary>
+              <span>Can I share my own notes or report a missing resource?</span>
+              <span className="faq-toggle" aria-hidden="true" />
+            </summary>
+            <p>
+              Yes. Use the feedback link to suggest a resource, share a
+              correction or ask how to contribute your notes.
+            </p>
+          </details>
+        </div>
+      </section>
+
       <section className="feedback-panel">
         <div>
           <span className="section-kicker">Help shape the shelf</span>
@@ -154,17 +225,17 @@ export default function Home() {
         </div>
         <div>
           <h3>Papers & Notes</h3>
-          <span>Question Papers</span>
-          <span>Unitwise Notes</span>
-          <span>Syllabus - 2024 Pattern</span>
-          <span>Reference Book</span>
-          <span>Question Bank & IMP question</span>
+          <Link className="footer-link" href="/browse">Question Papers</Link>
+          <Link className="footer-link" href="/browse">Unitwise Notes</Link>
+          <Link className="footer-link" href="/browse">Syllabus - 2024 Pattern</Link>
+          <Link className="footer-link" href="/browse">Reference Book</Link>
+          <Link className="footer-link" href="/browse">Question Bank & IMP question</Link>
         </div>
 
         <div>
           <h3>Branches</h3>
-          <span>First Year (FE)</span>
-          <span>Compurter Engineering</span>
+          <Link className="footer-link" href="/browse">First Year (FE)</Link>
+          <Link className="footer-link" href="/browse">Compurter Engineering</Link>
           <span>AI & Data Science</span>
           <span>Information Technology</span>
           <span>E & TC</span>
